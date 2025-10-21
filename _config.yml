@@ -1,21 +1,22 @@
 # site settings
 title: Mohrez Rahimi
-description: 3rd Dan in Taekwondo & Programmer
-email: mail@mohrez.net
+description: Taekwondo athlete | Programmer | Origamist
+email: mail@mohr3z.ir
 taglong: mohrez CV
 tagshort: MohammadReza Rahimi
-url: "https://portfolio.mohrez.net/"
+url: "https://mohr3z.ir/"
 baseurl: ""
 permalink: pretty
 twitter_username: username
 github_username: mohr3z
 linkedin_username: mohrez-rahimi
 stackoverflow_username: 26588224/mohrez
+instagram_username: mohrez.rahimi
 
 # author settings
 author:
   name: MohammadReza Rahimi
-  email: mail@mohrez.net
+  email: mail@mohr3z.ir
 photo: /assets/jpg/mohrez.jpg
 # build settings
 
