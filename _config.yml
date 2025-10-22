@@ -23,6 +23,10 @@ photo: /assets/jpg/mohrez.jpg
 exclude:
   - LICENSE
   - README.md
+ 
+# Ensure .well-known directory is copied to the generated site
+include:
+  - ".well-known"
 
 plugins:
   - jekyll-feed
