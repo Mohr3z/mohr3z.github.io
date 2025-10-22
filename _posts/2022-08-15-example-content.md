@@ -86,7 +86,13 @@ Aenean lacinia bibendum nulla sed consectetur. Etiam porta sem malesuada magna m
 
 Vestibulum id ligula porta felis euismod semper. Nullam quis risus eget urna mollis ornare vel eu leo. Donec sed odio dui.
 
-{% gist 8395a3dbdca0e34d55cfed5d96ea2f14 cvless-example.html %}
+<!-- Client-side embed for gist to avoid jekyll-gist build-time fetch -->
+<script src="https://gist.github.com/8395a3dbdca0e34d55cfed5d96ea2f14.js"></script>
+
+<noscript>
+For users with JavaScript disabled, you can view the gist directly on GitHub:
+<a href="https://gist.github.com/8395a3dbdca0e34d55cfed5d96ea2f14#file-cvless-example-html" target="_blank" rel="noopener">View gist: cvless-example.html</a>
+</noscript>
 
 Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum. Nullam quis risus eget urna mollis ornare vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Donec sed odio dui. Vestibulum id ligula porta felis euismod semper.
 
