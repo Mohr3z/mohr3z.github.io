@@ -1,3 +1,4 @@
+<!-- ---
 ---
 layout: cv
 title: CV
@@ -114,4 +115,4 @@ Ready to embark on a journey of innovation and excellence? I'd love to connect w
 - <span class="li-icon">{% include svg/mail.svg %}</span><a href="mailto:{{ site.email }}">{{ site.email }}</a>
 - <span class="li-icon">{% include svg/linkedin.svg %}</span><a href="https://www.linkedin.com/in/{{ site.linkedin_username }}">LinkedIn</a>
 
-Let's collaborate to unlock the full potential of technology together!
+Let's collaborate to unlock the full potential of technology together! -->
